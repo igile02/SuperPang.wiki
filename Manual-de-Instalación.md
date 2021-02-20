@@ -1,1 +1,1 @@
-a
+La instalación del juego es muy simple, solo debes descargar el zip del proyecto, descomprimirlo y ejecutar SuperPang.jar

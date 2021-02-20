@@ -1,2 +1,2 @@
-La instalación del juego es muy simple, solo debes descargar el zip del proyecto, descomprimirlo y ejecutar SuperPang.jar
+La instalación del juego es muy simple, solo debes descargar el zip del proyecto, descomprimirlo y ejecutar el archivo SuperPang.jar
 [![image.png](https://i.postimg.cc/wjXrg6yz/image.png)](https://postimg.cc/DSz6c3Pp)
